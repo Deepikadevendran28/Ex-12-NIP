@@ -1,10 +1,9 @@
 # Ex-12-NI-P
 
 
-**Aim**<br>
+#Aim:
 
-
-
+___________________________________________________
 
 
 
@@ -13,7 +12,7 @@
 To complete an online Cisco networking course, gain knowledge of network infrastructure and protocols, and obtain a course completion certificate as proof of learning.
 
 
-Requirements:
+**Requirements:**
 
 ____________________________________________________________
 
@@ -28,7 +27,7 @@ ____________________________________________________________
 
 
 
-  Procedure
+ **Procedure:**
 
 ____________________________________________________________
 
@@ -41,7 +40,7 @@ ____________________________________________________________
 6. Download the certificate in PDF format.
 
 
-PDF:
+**PDF:**
 
 ______________________________________________________
 
@@ -49,7 +48,7 @@ ______________________________________________________
 [Certificate.pdf](https://github.com/user-attachments/files/36157675/Certificate.pdf)
 
 
-Result:
+**Result:**
 
 ___________________________________________________________
 
