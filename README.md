@@ -3,8 +3,6 @@
 
 # Aim:
 
-___________________________________________________
-
 
 
 
@@ -12,9 +10,9 @@ ___________________________________________________
 To complete an online Cisco networking course, gain knowledge of network infrastructure and protocols, and obtain a course completion certificate as proof of learning.
 
 
-**Requirements:**
+# Requirements:
 
-____________________________________________________________
+
 
 
 - Computer or laptop
@@ -27,9 +25,9 @@ ____________________________________________________________
 
 
 
- **Procedure:**
+ # Procedure:
 
-____________________________________________________________
+
 
   
 1. Visit the Cisco Networking Academy website.
@@ -40,17 +38,17 @@ ____________________________________________________________
 6. Download the certificate in PDF format.
 
 
-**PDF:**
+# PDF:
 
-______________________________________________________
+
 
 
 [Certificate.pdf](https://github.com/user-attachments/files/36157675/Certificate.pdf)
 
 
-**Result:**
+# Result:
 
-___________________________________________________________
+
 
 
 The certificate of Completion is uploaded successfully.
